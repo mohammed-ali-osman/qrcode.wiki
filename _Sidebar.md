@@ -20,5 +20,4 @@
 
 ---
 #### Resources
-* [ISO/IEC 18004](https://www.iso.org/standard/62021.html)
-<br></br>
+* [ISO/IEC 18004](https://www.iso.org/standard/62021.html)  
